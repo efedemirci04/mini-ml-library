@@ -70,6 +70,22 @@ python test.py
 5. **Regularization**: sonuçları `Ridge(alpha=λ)` ve `LogisticRegression(C=1/λ)` ile karşılaştırır.
 6. **Overfitting deneyi**: 15 noktaya 10. derece polinom fit edip λ'nın etkisini gösterir.
 
+### Learning rate ve yakınsama
+
+Ham (normalize edilmemiş) veride gradient descent yalnızca küçük `alpha` ile yakınsar; `alpha=0.03` yavaşça, `alpha=0.05` hızla ıraksar.
+
+![Ham veri üzerinde gradient descent](images/gradient_descent_raw.png)
+
+### Z-score normalizasyonun etkisi
+
+Normalize edilmiş veride çok daha büyük `alpha` değerleri kullanılabilir: `alpha=1.0` ile cost 2-3 iterasyonda minimuma iner (ham veride bunun için binlerce iterasyon gerekiyordu). `alpha=2.5` ise ıraksar.
+
+![Normalize veride farklı alpha değerleri](images/normalized_alpha.png)
+
+### Regularization ve overfitting
+
+![Derece 10 polinom: λ'nın etkisi](images/regularization_overfitting.png)
+
 Örnek çıktı (overfitting deneyi):
 
 | λ | Train cost | Test cost | max\|w\| |
