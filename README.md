@@ -77,3 +77,7 @@ python test.py
 Regularization olmadan model train verisini ezberliyor (düşük train, yüksek test cost); uygun bir λ test hatasını belirgin şekilde düşürüyor, çok büyük λ ise underfit'e yol açıyor.
 
 Tüm karşılaştırmalarda ağırlıklar scikit-learn ile `atol=0.01` toleransında birebir eşleşir.
+
+## Lisans
+
+Bu proje [MIT Lisansı](LICENSE) ile lisanslanmıştır.
