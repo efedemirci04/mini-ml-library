@@ -70,6 +70,12 @@ python test.py
 5. **Regularization**: sonuçları `Ridge(alpha=λ)` ve `LogisticRegression(C=1/λ)` ile karşılaştırır.
 6. **Overfitting deneyi**: 15 noktaya 10. derece polinom fit edip λ'nın etkisini gösterir.
 
+Aşağıdaki grafikler `test.py` tarafından çizilir. Kodu değiştirdikten sonra `images/` klasöründeki PNG'leri yeniden üretmek için:
+
+```bash
+python save_plots.py
+```
+
 ### Learning rate ve yakınsama
 
 Ham (normalize edilmemiş) veride gradient descent yalnızca küçük `alpha` ile yakınsar; `alpha=0.03` yavaşça, `alpha=0.05` hızla ıraksar.
