@@ -1,5 +1,10 @@
 # Mini ML Library
 
+![Python](https://img.shields.io/badge/python-3.15-blue?logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/numpy-2.5-013243?logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/tested%20against-scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
 Sadece **NumPy** kullanarak sıfırdan yazılmış küçük bir makine öğrenmesi kütüphanesi. Linear ve Logistic Regression'ı gradient descent ve L2 regularization ile birlikte içerir; sonuçlar scikit-learn ile karşılaştırılarak doğrulanır.
 
 ## İçerik
